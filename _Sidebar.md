@@ -1,6 +1,6 @@
 #### [Abstract](https://github.com/github4rajiv/K-Means/wiki)
 #### [Introduction](https://github.com/github4rajiv/K-Means/wiki/Introduction)
-#### [Hstory](https://github.com/github4rajiv/K-Means/wiki/History)
+#### [History](https://github.com/github4rajiv/K-Means/wiki/History)
 #### [Algorithms](https://github.com/github4rajiv/K-Means/wiki/Algorithms)
 #### [Example](https://github.com/github4rajiv/K-Means/wiki/Example)
 #### [Applications](https://github.com/github4rajiv/K-Means/wiki/Applications)
