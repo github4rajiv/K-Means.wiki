@@ -1,4 +1,4 @@
-#### [Abstract](https://github.com/github4rajiv/K-Means/wiki)
+#### [Home](https://github.com/github4rajiv/K-Means/wiki)
 #### [Introduction](https://github.com/github4rajiv/K-Means/wiki/Introduction)
 #### [History](https://github.com/github4rajiv/K-Means/wiki/History)
 #### [Algorithms](https://github.com/github4rajiv/K-Means/wiki/Algorithms)
